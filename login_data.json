@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T18:52:02.591127-05:00",
+  "generated_at": "2026-12-01T19:57:52.242430-05:00",
   "sources": [
     {
       "key": "nycparks",
       "label": "NYC Parks",
       "status": "fresh",
-      "last_success": "2026-12-01T18:48:10.122721-05:00",
+      "last_success": "2026-12-01T19:54:46.166063-05:00",
       "error": null,
       "count": 0
     },
@@ -13,16 +13,16 @@
       "key": "rioc",
       "label": "RIOC",
       "status": "fresh",
-      "last_success": "2026-12-01T18:49:32.110949-05:00",
+      "last_success": "2026-12-01T19:57:14.668321-05:00",
       "error": null,
       "count": 1
     },
     {
       "key": "prospect",
       "label": "Prospect Park",
-      "status": "stale",
-      "last_success": "2026-12-01T15:50:05.644825-05:00",
-      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://prospectpark.aptussoft.com/Member/Aptus/Main\", waiting until \"networkidle\"\n",
+      "status": "fresh",
+      "last_success": "2026-12-01T19:57:52.224667-05:00",
+      "error": null,
       "count": 1
     }
   ],
@@ -1264,7 +1264,7 @@
       "site": "RIOC",
       "region": "Roosevelt Island",
       "source": "rioc",
-      "updated_at": "2026-12-01T18:49:32.110949-05:00",
+      "updated_at": "2026-12-01T19:57:14.668321-05:00",
       "stale": false,
       "default_type": "Outdoor",
       "lat": 40.762,
@@ -6022,8 +6022,8 @@
       "site": "Prospect",
       "region": "Brooklyn",
       "source": "prospect",
-      "updated_at": "2026-12-01T15:50:05.644825-05:00",
-      "stale": true,
+      "updated_at": "2026-12-01T19:57:52.224667-05:00",
+      "stale": false,
       "default_type": "Outdoor",
       "lat": 40.654,
       "lng": -73.962
