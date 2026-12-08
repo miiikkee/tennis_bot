@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-08T10:05:04.298148-05:00",
+  "generated_at": "2026-12-08T11:13:37.095969-05:00",
   "sources": [
     {
       "key": "nycparks",
       "label": "NYC Parks",
-      "status": "stale",
-      "last_success": "2026-12-08T07:19:43.422131-05:00",
-      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "status": "fresh",
+      "last_success": "2026-12-08T11:12:22.690108-05:00",
+      "error": null,
       "count": 0
     },
     {
       "key": "rioc",
       "label": "RIOC",
-      "status": "stale",
-      "last_success": "2026-12-08T07:20:07.427469-05:00",
-      "error": "APIRequestContext.get: getaddrinfo ENOTFOUND rioc.civicpermits.com\nCall log:\n  - → GET https://rioc.civicpermits.com/Permits/Facilities/3c9230f0-9e2c-4ff0-8ad7-5300eb475af5\n    - user-agent: Playwright/1.58.0 (arm64; macOS 26.3) python/3.12\n    - accept: */*\n    - accept-encoding: gzip,deflate,br\n    - cookie: _ga=GA1.2.307436563.1796589559; .ASPXAUTH=61E342BB96BF71676017D791B5DDD15F3D4995D285BCDB73ED9FB9E6F88EE7A773C0053D70051EFC53AE79DD2A2D7566443CAB77E92E6AB304975CCD900DC8576AE80BB675470CCA5CDA9D5F298C30D3198E926BCF2E59D71079FA3653AD431CBAA8718D943677B4E90D6273CC9370006A4C37513709E525AE62D90A8D02428818A295F3; _ga_7PNE7C8PW6=GS2.2.s1796589559$o1$g1$t1796589561$j58$l0$h0\n",
+      "status": "fresh",
+      "last_success": "2026-12-08T11:13:17.688858-05:00",
+      "error": null,
       "count": 1
     },
     {
       "key": "prospect",
       "label": "Prospect Park",
-      "status": "stale",
-      "last_success": "2026-12-08T06:03:45.748422-05:00",
-      "error": "Page.goto: net::ERR_INTERNET_DISCONNECTED at https://prospectpark.aptussoft.com/Member/Aptus/Calender\nCall log:\n  - navigating to \"https://prospectpark.aptussoft.com/Member/Aptus/Calender\", waiting until \"networkidle\"\n",
+      "status": "fresh",
+      "last_success": "2026-12-08T11:13:37.072054-05:00",
+      "error": null,
       "count": 1
     }
   ],
@@ -1264,8 +1264,8 @@
       "site": "RIOC",
       "region": "Roosevelt Island",
       "source": "rioc",
-      "updated_at": "2026-12-08T07:20:07.427469-05:00",
-      "stale": true,
+      "updated_at": "2026-12-08T11:13:17.688858-05:00",
+      "stale": false,
       "default_type": "Outdoor",
       "lat": 40.762,
       "lng": -73.949
@@ -1763,12 +1763,12 @@
             },
             "Clay: Court 1b": {
               "6:00 AM": {
-                "status": "available",
-                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
+                "status": "booked",
+                "href": null
               },
               "6:30 AM": {
-                "status": "available",
-                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
+                "status": "booked",
+                "href": null
               },
               "7:00 AM": {
                 "status": "booked",
@@ -2841,12 +2841,12 @@
                 "href": null
               },
               "8:00 PM": {
-                "status": "available",
-                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
+                "status": "booked",
+                "href": null
               },
               "8:30 PM": {
-                "status": "available",
-                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
+                "status": "booked",
+                "href": null
               },
               "9:00 PM": {
                 "status": "booked",
@@ -2866,7 +2866,7 @@
               }
             }
           },
-          "available_count": 16
+          "available_count": 12
         },
         {
           "date": "2026-12-09",
@@ -4205,12 +4205,12 @@
                 "href": null
               },
               "11:00 AM": {
-                "status": "booked",
-                "href": null
+                "status": "available",
+                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
               },
               "11:30 AM": {
-                "status": "booked",
-                "href": null
+                "status": "available",
+                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
               },
               "12:00 PM": {
                 "status": "booked",
@@ -4440,7 +4440,7 @@
               }
             }
           },
-          "available_count": 14
+          "available_count": 16
         },
         {
           "date": "2026-12-10",
@@ -5763,12 +5763,12 @@
                 "href": null
               },
               "9:00 AM": {
-                "status": "booked",
-                "href": null
+                "status": "available",
+                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
               },
               "9:30 AM": {
-                "status": "booked",
-                "href": null
+                "status": "available",
+                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
               },
               "10:00 AM": {
                 "status": "booked",
@@ -5893,12 +5893,12 @@
                 "href": null
               },
               "8:00 AM": {
-                "status": "booked",
-                "href": null
+                "status": "available",
+                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
               },
               "8:30 AM": {
-                "status": "booked",
-                "href": null
+                "status": "available",
+                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
               },
               "9:00 AM": {
                 "status": "booked",
@@ -6014,16 +6014,16 @@
               }
             }
           },
-          "available_count": 2
+          "available_count": 6
         }
       ],
-      "available_total": 32,
+      "available_total": 34,
       "book_kind": "facility",
       "site": "Prospect",
       "region": "Brooklyn",
       "source": "prospect",
-      "updated_at": "2026-12-08T06:03:45.748422-05:00",
-      "stale": true,
+      "updated_at": "2026-12-08T11:13:37.072054-05:00",
+      "stale": false,
       "default_type": "Outdoor",
       "lat": 40.654,
       "lng": -73.962
