@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-08T18:36:55.762708-05:00",
+  "generated_at": "2026-12-08T23:35:42.164055-05:00",
   "sources": [
     {
       "key": "nycparks",
       "label": "NYC Parks",
       "status": "fresh",
-      "last_success": "2026-12-08T18:36:07.185592-05:00",
+      "last_success": "2026-12-08T23:34:19.117787-05:00",
       "error": null,
       "count": 0
     },
     {
       "key": "rioc",
       "label": "RIOC",
-      "status": "fresh",
+      "status": "stale",
       "last_success": "2026-12-08T18:36:35.119428-05:00",
-      "error": null,
+      "error": "APIRequestContext.get: read ECONNRESET\nCall log:\n  - → GET https://rioc.civicpermits.com/Permits/Facilities/2158c5f2-8734-4755-b2ef-2627d4a5f0b1\n    - user-agent: Playwright/1.58.0 (arm64; macOS 26.3) python/3.12\n    - accept: */*\n    - accept-encoding: gzip,deflate,br\n    - cookie: _ga=GA1.2.422022807.1796765657; _gid=GA1.2.224884082.1796765657; .ASPXAUTH=78D3894329BD6A3846113AD89B7678B87764DBEFFF8BEBE738C59FC630683B90FDEC77E601C5C0E58F72127BD64ED32564C84732447398345515056C85F5BF094556F527724CD45E1432046025B9ADAB8D207EBAAE3F5F3F776C5B11000550024CF62481007334C4B79983A5DE091F1096C9D4405911DA9C623732263ACC144DE0449DD5; _ga_7PNE7C8PW6=GS2.2.s1796765657$o1$g1$t1796765658$j59$l0$h0\n",
       "count": 1
     },
     {
       "key": "prospect",
       "label": "Prospect Park",
       "status": "fresh",
-      "last_success": "2026-12-08T18:36:55.744505-05:00",
+      "last_success": "2026-12-08T23:35:42.150580-05:00",
       "error": null,
       "count": 1
     }
@@ -1265,7 +1265,7 @@
       "region": "Roosevelt Island",
       "source": "rioc",
       "updated_at": "2026-12-08T18:36:35.119428-05:00",
-      "stale": false,
+      "stale": true,
       "default_type": "Outdoor",
       "lat": 40.762,
       "lng": -73.949
@@ -3061,12 +3061,12 @@
             },
             "Clay: Court 2a": {
               "6:00 AM": {
-                "status": "available",
-                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
+                "status": "booked",
+                "href": null
               },
               "6:30 AM": {
-                "status": "available",
-                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
+                "status": "booked",
+                "href": null
               },
               "7:00 AM": {
                 "status": "booked",
@@ -3889,12 +3889,12 @@
             },
             "Clay: Court 5b": {
               "6:00 AM": {
-                "status": "booked",
-                "href": null
+                "status": "available",
+                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
               },
               "6:30 AM": {
-                "status": "booked",
-                "href": null
+                "status": "available",
+                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
               },
               "7:00 AM": {
                 "status": "booked",
@@ -5763,12 +5763,12 @@
                 "href": null
               },
               "9:00 AM": {
-                "status": "available",
-                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
+                "status": "booked",
+                "href": null
               },
               "9:30 AM": {
-                "status": "available",
-                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
+                "status": "booked",
+                "href": null
               },
               "10:00 AM": {
                 "status": "booked",
@@ -6014,15 +6014,15 @@
               }
             }
           },
-          "available_count": 4
+          "available_count": 2
         }
       ],
-      "available_total": 32,
+      "available_total": 30,
       "book_kind": "facility",
       "site": "Prospect",
       "region": "Brooklyn",
       "source": "prospect",
-      "updated_at": "2026-12-08T18:36:55.744505-05:00",
+      "updated_at": "2026-12-08T23:35:42.150580-05:00",
       "stale": false,
       "default_type": "Outdoor",
       "lat": 40.654,
