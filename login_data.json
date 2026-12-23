@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-22T18:06:51.129956-05:00",
+  "generated_at": "2026-12-22T23:20:06.362990-05:00",
   "sources": [
     {
       "key": "nycparks",
       "label": "NYC Parks",
       "status": "fresh",
-      "last_success": "2026-12-22T18:05:55.567400-05:00",
+      "last_success": "2026-12-22T23:09:01.280292-05:00",
       "error": null,
       "count": 0
     },
     {
       "key": "rioc",
       "label": "RIOC",
-      "status": "fresh",
+      "status": "stale",
       "last_success": "2026-12-22T18:06:28.097453-05:00",
-      "error": null,
+      "error": "APIRequestContext.post: Timeout 30000ms exceeded.\nCall log:\n  - → POST https://rioc.civicpermits.com/Permits/ConflictCheck\n    - user-agent: Playwright/1.58.0 (arm64; macOS 26.3) python/3.12\n    - accept: */*\n    - accept-encoding: gzip,deflate,br\n    - Content-Type: application/json; charset=utf-8\n    - content-length: 1079\n    - cookie: _ga=GA1.2.846006534.1797980764; _gid=GA1.2.1406808253.1797980764; .ASPXAUTH=12530579B8703BE69BA143DC0FE823DF5C38BDE67918BC4457EB60B344601A135281C0ED685E352D4430A048394641D5FF12A819139BE15D9ED2FFB74614D9BD492C682D2348E0836A693644A035ED3E20F5FD546D075FE851D01FA7D2C4F21E6205FF37D6F5AB6BCA11FF85791C387475DC32537B047A6476880D6E6F39A13A738E8BC7; _ga_7PNE7C8PW6=GS2.2.s1797980764$o1$g1$t1797980766$j58$l0$h0\n",
       "count": 1
     },
     {
       "key": "prospect",
       "label": "Prospect Park",
       "status": "fresh",
-      "last_success": "2026-12-22T18:06:51.103740-05:00",
+      "last_success": "2026-12-22T23:20:06.321928-05:00",
       "error": null,
       "count": 1
     }
@@ -1265,7 +1265,7 @@
       "region": "Roosevelt Island",
       "source": "rioc",
       "updated_at": "2026-12-22T18:06:28.097453-05:00",
-      "stale": false,
+      "stale": true,
       "default_type": "Outdoor",
       "lat": 40.762,
       "lng": -73.949
@@ -2029,12 +2029,12 @@
                 "href": null
               },
               "10:00 PM": {
-                "status": "available",
-                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
+                "status": "booked",
+                "href": null
               },
               "10:30 PM": {
-                "status": "available",
-                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
+                "status": "booked",
+                "href": null
               }
             },
             "Clay: Court 3b": {
@@ -2866,7 +2866,7 @@
               }
             }
           },
-          "available_count": 24
+          "available_count": 22
         },
         {
           "date": "2026-12-23",
@@ -3011,20 +3011,20 @@
                 "href": null
               },
               "5:00 PM": {
-                "status": "available",
-                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
+                "status": "booked",
+                "href": null
               },
               "5:30 PM": {
-                "status": "available",
-                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
+                "status": "booked",
+                "href": null
               },
               "6:00 PM": {
-                "status": "available",
-                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
+                "status": "booked",
+                "href": null
               },
               "6:30 PM": {
-                "status": "available",
-                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
+                "status": "booked",
+                "href": null
               },
               "7:00 PM": {
                 "status": "booked",
@@ -3961,12 +3961,12 @@
                 "href": null
               },
               "3:00 PM": {
-                "status": "booked",
-                "href": null
+                "status": "available",
+                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
               },
               "3:30 PM": {
-                "status": "booked",
-                "href": null
+                "status": "available",
+                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
               },
               "4:00 PM": {
                 "status": "booked",
@@ -4269,12 +4269,12 @@
                 "href": null
               },
               "7:00 PM": {
-                "status": "booked",
-                "href": null
+                "status": "available",
+                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
               },
               "7:30 PM": {
-                "status": "booked",
-                "href": null
+                "status": "available",
+                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
               },
               "8:00 PM": {
                 "status": "booked",
@@ -4293,12 +4293,12 @@
                 "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
               },
               "10:00 PM": {
-                "status": "available",
-                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
+                "status": "booked",
+                "href": null
               },
               "10:30 PM": {
-                "status": "available",
-                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
+                "status": "booked",
+                "href": null
               }
             },
             "Hard: Court 4a": {
@@ -4440,7 +4440,7 @@
               }
             }
           },
-          "available_count": 44
+          "available_count": 42
         },
         {
           "date": "2026-12-24",
@@ -4505,12 +4505,12 @@
                 "href": null
               },
               "7:00 AM": {
-                "status": "available",
-                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
+                "status": "booked",
+                "href": null
               },
               "7:30 AM": {
-                "status": "available",
-                "href": "https://prospectpark.aptussoft.com/Member/Aptus/Main"
+                "status": "booked",
+                "href": null
               },
               "8:00 AM": {
                 "status": "booked",
@@ -6014,15 +6014,15 @@
               }
             }
           },
-          "available_count": 18
+          "available_count": 16
         }
       ],
-      "available_total": 86,
+      "available_total": 80,
       "book_kind": "facility",
       "site": "Prospect",
       "region": "Brooklyn",
       "source": "prospect",
-      "updated_at": "2026-12-22T18:06:51.103740-05:00",
+      "updated_at": "2026-12-22T23:20:06.321928-05:00",
       "stale": false,
       "default_type": "Outdoor",
       "lat": 40.654,
